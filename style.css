@@ -1,0 +1,446 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #25213b;
+    background: #faf9ff;
+}
+
+
+/* ===== HEADER ===== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 2px 20px rgba(80, 60, 150, 0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+
+    background: linear-gradient(90deg, #6c4cff, #d14cff);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav a {
+    text-decoration: none;
+    color: #403b59;
+
+    margin-left: 25px;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #7454ff;
+}
+
+
+/* ===== HERO ===== */
+
+.hero {
+    min-height: 92vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background:
+        radial-gradient(circle at 10% 20%, #e7dcff 0%, transparent 30%),
+        radial-gradient(circle at 90% 80%, #ffdff5 0%, transparent 30%),
+        linear-gradient(135deg, #faf8ff, #f2efff);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+
+/* Profile photo */
+
+.profile-photo {
+    width: 160px;
+    height: 160px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid white;
+
+    box-shadow:
+        0 10px 35px rgba(110, 76, 255, 0.25),
+        0 0 0 6px #e5ddff;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #684cff, #d14cff);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero h2 {
+    color: #5d5674;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #706b82;
+
+    font-size: 17px;
+
+    max-width: 650px;
+
+    margin: auto;
+}
+
+
+/* ===== BUTTONS ===== */
+
+.buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 13px 27px;
+
+    margin: 6px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.primary {
+    color: white;
+
+    background: linear-gradient(
+        90deg,
+        #684cff,
+        #b44cff
+    );
+
+    box-shadow: 0 8px 20px rgba(104, 76, 255, 0.25);
+}
+
+.secondary {
+    color: #684cff;
+
+    background: white;
+
+    border: 2px solid #dcd3ff;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+
+/* ===== SECTIONS ===== */
+
+section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+
+    font-size: 32px;
+
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #7656ff;
+}
+
+
+/* ===== ABOUT ===== */
+
+.about {
+    max-width: 850px;
+
+    margin: auto;
+
+    text-align: center;
+
+    color: #69647a;
+
+    font-size: 17px;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 35px rgba(70, 50, 120, 0.08);
+}
+
+
+/* ===== SKILLS ===== */
+
+.skills {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    max-width: 900px;
+
+    margin: auto;
+}
+
+.skill {
+    padding: 14px 25px;
+
+    background: white;
+
+    border-radius: 30px;
+
+    color: #55458d;
+
+    font-weight: 600;
+
+    border: 1px solid #e8e1ff;
+
+    box-shadow:
+        0 5px 18px rgba(90, 60, 150, 0.07);
+
+    transition: 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-5px);
+
+    background: linear-gradient(
+        90deg,
+        #684cff,
+        #b44cff
+    );
+
+    color: white;
+}
+
+
+/* ===== PROJECTS ===== */
+
+.projects {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 28px;
+}
+
+.project {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    border-top: 4px solid #7656ff;
+
+    box-shadow:
+        0 10px 30px rgba(70, 50, 120, 0.08);
+
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 40px rgba(100, 70, 200, 0.15);
+}
+
+.project-icon {
+    font-size: 35px;
+
+    margin-bottom: 15px;
+}
+
+.project h3 {
+    color: #5d45c8;
+
+    margin-bottom: 12px;
+
+    font-size: 21px;
+}
+
+.project p {
+    color: #706b82;
+
+    margin-bottom: 10px;
+}
+
+.project a {
+    display: inline-block;
+
+    margin-top: 12px;
+
+    text-decoration: none;
+
+    color: #7656ff;
+
+    font-weight: bold;
+}
+
+
+/* ===== EDUCATION ===== */
+
+.education-container {
+    max-width: 750px;
+
+    margin: auto;
+}
+
+.education {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(70, 50, 120, 0.08);
+
+    border-left: 5px solid #7656ff;
+}
+
+.education h3 {
+    color: #5d45c8;
+
+    margin-bottom: 8px;
+}
+
+.education p {
+    color: #706b82;
+}
+
+
+/* ===== CONTACT ===== */
+
+.contact {
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f0ebff,
+            #ffeafa
+        );
+
+    padding: 50px 20px;
+
+    border-radius: 25px;
+}
+
+.contact p {
+    margin: 15px;
+}
+
+.contact a {
+    color: #674cff;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    background: #211b38;
+
+    color: #d8d2ea;
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .profile-photo {
+        width: 130px;
+        height: 130px;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+}

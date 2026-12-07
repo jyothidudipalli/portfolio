@@ -1,0 +1,156 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 380px;
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+
+    margin-bottom: 15px;
+
+    color: #667eea;
+}
+
+label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    font-weight: bold;
+
+    color: #333;
+}
+
+input {
+    width: 100%;
+
+    padding: 11px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+
+    border-color: #667eea;
+}
+
+button {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background-color: #667eea;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #5568d9;
+}
+
+.link {
+    text-align: center;
+
+    margin-top: 18px;
+
+    color: #555;
+}
+
+.link a {
+    color: #667eea;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#loginMessage,
+#registerMessage {
+    text-align: center;
+
+    margin-top: 12px;
+
+    font-weight: bold;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+
+#registerPage {
+    display: none;
+}
+
+#welcomePage {
+    display: none;
+
+    text-align: center;
+}
+
+#welcomePage p {
+    margin: 15px 0;
+
+    font-size: 17px;
+}
+
+.logout {
+    background-color: #e74c3c;
+}
+
+.logout:hover {
+    background-color: #c0392b;
+}
